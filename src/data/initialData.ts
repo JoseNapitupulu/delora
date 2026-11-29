@@ -11,10 +11,10 @@ import evidenceLab from '../assets/images/evidence_lab_assist_1795660890020.jpg'
 import evidenceSeminar from '../assets/images/evidence_seminar_crew_1795660890739.jpg';
 
 export const PHOTO_EVIDENCE = {
-  garden: evidenceGarden,
-  library: evidenceLibrary,
-  lab: evidenceLab,
-  seminar: evidenceSeminar,
+  garden: evidenceGarden.src,
+  library: evidenceLibrary.src,
+  lab: evidenceLab.src,
+  seminar: evidenceSeminar.src,
 };
 
 export const CURRENT_STUDENT_ID = 'mhs-1';

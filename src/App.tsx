@@ -1,28 +1,30 @@
+'use client';
+
 import {MotionConfig} from 'motion/react';
 import {DeloraProvider, useDelora} from './context/DeloraContext';
 import {AppShell} from './components/layout/AppShell';
 import {ToastContainer} from './components/ui/ToastContainer';
 import {SahalaTeamBadge} from './components/ui/SahalaTeamBadge';
-import {LoginPage} from './pages/LoginPage';
+import {LoginPage} from './screens/LoginPage';
 
-import {StudentDashboard} from './pages/student/StudentDashboard';
-import {StudentActivities} from './pages/student/StudentActivities';
-import {StudentSchedule} from './pages/student/StudentSchedule';
-import {StudentAssignments} from './pages/student/StudentAssignments';
-import {StudentEvidence} from './pages/student/StudentEvidence';
-import {StudentHistory} from './pages/student/StudentHistory';
+import {StudentDashboard} from './screens/student/StudentDashboard';
+import {StudentActivities} from './screens/student/StudentActivities';
+import {StudentSchedule} from './screens/student/StudentSchedule';
+import {StudentAssignments} from './screens/student/StudentAssignments';
+import {StudentEvidence} from './screens/student/StudentEvidence';
+import {StudentHistory} from './screens/student/StudentHistory';
 
-import {AdvisorDashboard} from './pages/advisor/AdvisorDashboard';
-import {AdvisorActivities} from './pages/advisor/AdvisorActivities';
-import {AdvisorReview} from './pages/advisor/AdvisorReview';
-import {AdvisorHistory} from './pages/advisor/AdvisorHistory';
+import {AdvisorDashboard} from './screens/advisor/AdvisorDashboard';
+import {AdvisorActivities} from './screens/advisor/AdvisorActivities';
+import {AdvisorReview} from './screens/advisor/AdvisorReview';
+import {AdvisorHistory} from './screens/advisor/AdvisorHistory';
 
-import {AdminDashboard} from './pages/admin/AdminDashboard';
-import {AdminActivities} from './pages/admin/AdminActivities';
-import {AdminAssignments} from './pages/admin/AdminAssignments';
-import {AdminStudents} from './pages/admin/AdminStudents';
-import {AdminVerification} from './pages/admin/AdminVerification';
-import {AdminRecap} from './pages/admin/AdminRecap';
+import {AdminDashboard} from './screens/admin/AdminDashboard';
+import {AdminActivities} from './screens/admin/AdminActivities';
+import {AdminAssignments} from './screens/admin/AdminAssignments';
+import {AdminStudents} from './screens/admin/AdminStudents';
+import {AdminVerification} from './screens/admin/AdminVerification';
+import {AdminRecap} from './screens/admin/AdminRecap';
 
 function DeloraRouter() {
   const {isAuthenticated, role, activeMenu} = useDelora();

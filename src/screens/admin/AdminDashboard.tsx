@@ -3,15 +3,10 @@ import {ArrowRight, CalendarDays, ShieldCheck} from 'lucide-react';
 import {useDelora} from '../../context/DeloraContext';
 import {DeloraMosaicOrnament} from '../../components/ui/DeloraMosaic';
 import {CategoryLabel, VerificationStageLabel} from '../../components/ui/StatusText';
-
-const TODAY_LABEL = new Intl.DateTimeFormat('id-ID', {
-  weekday: 'long',
-  day: 'numeric',
-  month: 'long',
-  year: 'numeric',
-}).format(new Date());
+import {useTodayLabel} from '../../hooks/useTodayLabel';
 
 export function AdminDashboard() {
+  const todayLabel = useTodayLabel();
   const {students, activities, evidences, setActiveMenu} = useDelora();
 
   const pendingFinal = evidences.filter(
@@ -57,7 +52,7 @@ export function AdminDashboard() {
             <div className="inline-flex flex-wrap items-center gap-x-2 gap-y-1 text-[12px] font-medium text-[#7CC4FA]">
               <span className="inline-flex items-center gap-1.5">
                 <CalendarDays className="h-3.5 w-3.5 text-[#2DD4BF]" />
-                <span>{TODAY_LABEL}</span>
+                <span>{todayLabel}</span>
               </span>
               <span className="text-white/40" aria-hidden="true">
                 ·

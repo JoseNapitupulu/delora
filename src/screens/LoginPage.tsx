@@ -6,15 +6,9 @@ import {DeloraLogoMark} from '../components/layout/AppShell';
 import {DeloraMosaicBackdrop, DeloraMosaicStrip} from '../components/ui/DeloraMosaic';
 import {UserRole} from '../types/delora';
 import loginHeroImage from '../assets/images/login_campus_delora_1795662776543.jpg';
+import {useTodayLabel} from '../hooks/useTodayLabel';
 
-const TODAY_LABEL = new Intl.DateTimeFormat('id-ID', {
-  weekday: 'long',
-  day: 'numeric',
-  month: 'long',
-  year: 'numeric',
-}).format(new Date());
-
-const LOGIN_HERO_IMAGE = loginHeroImage;
+const LOGIN_HERO_IMAGE = loginHeroImage.src;
 
 const ROLE_PRESETS: Record<UserRole, {label: string; email: string}> = {
   mahasiswa: {
@@ -33,6 +27,7 @@ const ROLE_PRESETS: Record<UserRole, {label: string; email: string}> = {
 
 export function LoginPage() {
   const {login} = useDelora();
+  const todayLabel = useTodayLabel();
   const [selectedRole, setSelectedRole] = useState<UserRole>('mahasiswa');
   const [identifier, setIdentifier] = useState(ROLE_PRESETS.mahasiswa.email);
   const [password, setPassword] = useState('••••••••••••');
@@ -81,7 +76,7 @@ export function LoginPage() {
           </div>
           <span className="inline-flex items-center gap-1.5 rounded-full bg-white/14 px-3.5 py-1.5 text-[12px] font-medium text-white backdrop-blur-xs">
             <CalendarDays className="h-3.5 w-3.5 text-[#2DD4BF]" />
-            <span>{TODAY_LABEL}</span>
+            <span>{todayLabel}</span>
           </span>
         </div>
 
@@ -124,7 +119,7 @@ export function LoginPage() {
             </div>
             <div className="inline-flex items-center gap-1.5 rounded-full bg-[#17324D]/80 px-3.5 py-1 text-[11px] font-medium text-white shadow-sm backdrop-blur-md">
               <CalendarDays className="h-3 w-3 text-[#2DD4BF]" />
-              <span>{TODAY_LABEL}</span>
+              <span>{todayLabel}</span>
             </div>
           </div>
         </motion.div>
@@ -139,7 +134,7 @@ export function LoginPage() {
           <div>
             <div className="hidden items-center gap-1.5 text-[12px] font-medium text-[#168C8C] lg:inline-flex">
               <CalendarDays className="h-3.5 w-3.5" />
-              <span>{TODAY_LABEL}</span>
+              <span>{todayLabel}</span>
             </div>
             <h1 className="text-[24px] font-semibold tracking-tight text-[#17324D] sm:text-[28px] lg:mt-1.5">
               Masuk ke Delora

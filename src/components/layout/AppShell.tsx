@@ -56,7 +56,7 @@ const ROLE_LABELS: Record<
   },
 };
 
-const DELORA_LOGO_SRC = deloraLogo;
+const DELORA_LOGO_SRC = deloraLogo.src;
 
 export function DeloraLogoMark({
   light = false,

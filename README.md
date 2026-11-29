@@ -1,20 +1,12 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Delora
 
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/53744310-884d-4e9e-9674-30a9cf914314
+Platform layanan kemahasiswaan berbasis Next.js dan diekspor sebagai situs statis
+untuk GitHub Pages di `/delora/`.
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
+**Prerequisite:** Node.js 22 or later.
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+1. Install dependencies: `npm install`
+2. Start the development server: `npm run dev`
+3. Create the static export: `npm run build` (output: `out/`)
