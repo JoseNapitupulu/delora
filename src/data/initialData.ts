@@ -5,12 +5,16 @@ import {
   ScheduleBlock,
   StudentRecord,
 } from '../types/delora';
+import evidenceGarden from '../assets/images/evidence_garden_cleanup_1795660890056.jpg';
+import evidenceLibrary from '../assets/images/evidence_library_archive_1795660889677.jpg';
+import evidenceLab from '../assets/images/evidence_lab_assist_1795660890020.jpg';
+import evidenceSeminar from '../assets/images/evidence_seminar_crew_1795660890739.jpg';
 
 export const PHOTO_EVIDENCE = {
-  garden: '/src/assets/images/evidence_garden_cleanup_1795660890056.jpg',
-  library: '/src/assets/images/evidence_library_archive_1795660889677.jpg',
-  lab: '/src/assets/images/evidence_lab_assist_1795660890020.jpg',
-  seminar: '/src/assets/images/evidence_seminar_crew_1795660890739.jpg',
+  garden: evidenceGarden,
+  library: evidenceLibrary,
+  lab: evidenceLab,
+  seminar: evidenceSeminar,
 };
 
 export const CURRENT_STUDENT_ID = 'mhs-1';

@@ -5,6 +5,7 @@ import {useDelora} from '../context/DeloraContext';
 import {DeloraLogoMark} from '../components/layout/AppShell';
 import {DeloraMosaicBackdrop, DeloraMosaicStrip} from '../components/ui/DeloraMosaic';
 import {UserRole} from '../types/delora';
+import loginHeroImage from '../assets/images/login_campus_delora_1795662776543.jpg';
 
 const TODAY_LABEL = new Intl.DateTimeFormat('id-ID', {
   weekday: 'long',
@@ -13,7 +14,7 @@ const TODAY_LABEL = new Intl.DateTimeFormat('id-ID', {
   year: 'numeric',
 }).format(new Date());
 
-const LOGIN_HERO_IMAGE = '/src/assets/images/login_campus_delora_1795662776543.jpg';
+const LOGIN_HERO_IMAGE = loginHeroImage;
 
 const ROLE_PRESETS: Record<UserRole, {label: string; email: string}> = {
   mahasiswa: {

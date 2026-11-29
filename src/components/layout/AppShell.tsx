@@ -18,6 +18,7 @@ import {
 } from 'lucide-react';
 import {useDelora} from '../../context/DeloraContext';
 import {UserRole} from '../../types/delora';
+import deloraLogo from '../../assets/images/Ikon_Jam_Pasir_Abstrak_Biru_Teal_17d8a924.png';
 import {DeloraMosaicOrnament} from '../ui/DeloraMosaic';
 
 interface NavItem {
@@ -55,7 +56,7 @@ const ROLE_LABELS: Record<
   },
 };
 
-const DELORA_LOGO_SRC = '/assets/aistudio/Ikon_Jam_Pasir_Abstrak_Biru_Teal_17d8a924.png';
+const DELORA_LOGO_SRC = deloraLogo;
 
 export function DeloraLogoMark({
   light = false,
