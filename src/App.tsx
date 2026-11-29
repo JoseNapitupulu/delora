@@ -2,6 +2,7 @@ import {MotionConfig} from 'motion/react';
 import {DeloraProvider, useDelora} from './context/DeloraContext';
 import {AppShell} from './components/layout/AppShell';
 import {ToastContainer} from './components/ui/ToastContainer';
+import {SahalaTeamBadge} from './components/ui/SahalaTeamBadge';
 import {LoginPage} from './pages/LoginPage';
 
 import {StudentDashboard} from './pages/student/StudentDashboard';
@@ -86,6 +87,7 @@ export default function App() {
       <DeloraProvider>
         <DeloraRouter />
         <ToastContainer />
+        <SahalaTeamBadge />
       </DeloraProvider>
     </MotionConfig>
   );
